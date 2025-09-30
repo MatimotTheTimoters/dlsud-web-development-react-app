@@ -1,7 +1,7 @@
 import React from 'react';
-import './footer.css';
+import './Footer.css';
 
-function FooterComponent() {
+function Footer() {
     return (
         <footer className='footer'>
             <p>&copy; {new Date().getFullYear()} BIT34 - Sta. Ana</p>
@@ -9,4 +9,4 @@ function FooterComponent() {
     );
 }
 
-export default FooterComponent;
+export default Footer;
