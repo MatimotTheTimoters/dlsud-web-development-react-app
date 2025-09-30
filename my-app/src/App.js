@@ -7,7 +7,12 @@ import FooterComponent from './components/FooterComponent';
 
 function App() {
   return (
-    
+    <div className='App'>
+      <NavbarComponent />
+      <HeroComponent />
+      <BodyComponent />
+      <FooterComponent />
+    </div>
   );
 }
 
